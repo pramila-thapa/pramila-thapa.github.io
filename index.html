@@ -5,129 +5,147 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pramila Thapa | Accounts and Travel Operations</title>
   <meta name="description" content="Pramila Thapa handles accounts, bookings and office operations at a travel company in Kathmandu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=Fira+Code:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header class="top wrap">
-    <a class="brand" href="#">Pramila Thapa</a>
-    <nav aria-label="Sections">
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <nav>
+    <a href="#home" data-ne="प्रमिला थापा">Pramila Thapa</a>
+    <span>
+      <a href="#work" data-ne="काम">Work</a>
+      <a href="#languages" data-ne="भाषा">Languages</a>
+      <a href="#contact" data-ne="सम्पर्क">Contact</a>
+      <select id="lang" aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="ne" lang="ne">नेपाली</option>
+      </select>
+    </span>
+  </nav>
+
+  <header class="hero page" id="home">
+    <img class="photo" src="photo.jpg" alt="Pramila Thapa" width="180" height="180">
+    <p class="hello">Namaste, my name is</p>
+    <h1><span data-ne="प्रमिला थापा।">Pramila Thapa.</span><br><span data-ne="लेखा र बुकिङ।">Accounts and bookings.</span></h1>
+    <p class="lead" data-ne="म काठमाडौंको इजी लिंक्स ट्राभल्समा हिसाबकिताब, बुकिङ र दैनिक कार्यालयको काम हेर्छु।">I look after the books, the bookings and the daily office work at Easy Links Travels in Kathmandu.</p>
+    <div class="actions">
+      <a class="btn primary" href="tel:+9779863423338" data-ne="फोन गर्नुहोस्">Call me</a>
+      <a class="btn" href="mailto:pramilathapa488@gmail.com" data-ne="इमेल">Email</a>
+    </div>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <div class="intro">
-        <h1>Pramila<br>Thapa</h1>
-        <p class="role">Accounts and Travel Operations Officer</p>
-        <p>I look after the books, the bookings and the daily office work at Easy Links Travels in Kathmandu.</p>
-        <p class="actions">
-          <a class="button" href="#contact">Contact me</a>
-          <button class="button plain" type="button" onclick="window.print()">Save as PDF</button>
-        </p>
-      </div>
-      <img class="portrait" src="photo.jpg" alt="Portrait of Pramila Thapa" width="825" height="1100">
+  <main class="page">
+    <section class="reveal">
+      <p data-ne="मैले काम गरेको पद">I have worked as</p>
+      <ul class="big">
+        <li data-ne="लेखा तथा ट्राभल सञ्चालन अधिकृत">Accounts and travel operations officer</li>
+        <li data-ne="बैंक इन्टर्न">Bank intern</li>
+      </ul>
     </section>
 
-    <section class="band" id="experience">
-      <div class="wrap row">
-        <h2>Experience</h2>
-        <div>
-          <article class="entry">
-            <p class="when">December 2025 to present</p>
-            <h3>Accounts and Travel Operations Officer</h3>
-            <p class="where">Easy Links Travels Pvt. Ltd., Gongabu, Kathmandu</p>
-            <ul>
-              <li>Keep the company's accounts</li>
-              <li>Handle travel bookings</li>
-              <li>Take care of day-to-day office tasks</li>
-            </ul>
-          </article>
-          <article class="entry">
-            <p class="when">24 April to 4 July 2022</p>
-            <h3>Intern</h3>
-            <p class="where">Citizens Bank, Lambagar Branch, Nepaltar, Kathmandu</p>
-          </article>
-        </div>
+    <section class="reveal">
+      <p class="eyebrow" data-ne="छोटकरीमा">Synopsis</p>
+      <h2 data-ne="मेरो बारेमा">About me</h2>
+      <div class="card">
+        <p data-ne="म नेपालको काभ्रेपलाञ्चोकबाट हुँ र अहिले भक्तपुरमा बस्छु। म त्रिभुवन विश्वविद्यालयमा बीबीएस पढ्दै छु, र लेखा तथा कम्प्युटरको तालिम लिएको छु। म स्पष्ट कुरा गर्छु, नयाँ कुरा सिक्न तयार रहन्छु र टोलीको अगुवाइ गर्न सक्छु।">I am from Kavrepalanchok, Nepal, and now live in Bhaktapur. I am studying for a BBS at Tribhuvan University and have trained in accounting and computers. I communicate clearly, I am willing to learn and I can lead a team.</p>
       </div>
     </section>
 
-    <section class="wrap row" id="education">
-      <h2>Education and training</h2>
-      <div>
-        <article class="entry">
-          <p class="when">In progress</p>
-          <h3>Bachelor of Business Studies (BBS)</h3>
-          <p class="where">NR College, Kathmandu, Tribhuvan University</p>
-        </article>
-        <article class="entry">
-          <p class="when">2075 BS</p>
-          <h3>Higher Secondary (+2)</h3>
-          <p class="where">Shree Laxmi Narayan Higher Secondary School, Kavrepalanchok</p>
-        </article>
-        <article class="entry">
-          <p class="when">2072 BS</p>
-          <h3>School Leaving Certificate (SLC)</h3>
-          <p class="where">Shree Laxmi Narayan Higher Secondary School, Kavrepalanchok</p>
-        </article>
-        <article class="entry">
-          <p class="when">30 April to 5 May 2023</p>
-          <h3>Accounting Training</h3>
-          <p class="where">SERA Computer Training</p>
-        </article>
-        <article class="entry">
-          <p class="when">2077/06/12 to 2077/12/25 BS</p>
-          <h3>Diploma in Computer Training</h3>
-          <p class="where">Dell Institute &amp; Consultancy Pvt. Ltd.</p>
-        </article>
+    <section class="reveal" id="work">
+      <p class="eyebrow" data-ne="करियर">Career</p>
+      <h2 data-ne="कार्य अनुभव">Experience</h2>
+      <ol class="route" aria-label="Kavrepalanchok, then Kathmandu, now Bhaktapur">
+        <li><button type="button" data-city="kavre" aria-pressed="false" data-ne="काभ्रे">Kavre</button></li>
+        <li><button type="button" data-city="kathmandu" aria-pressed="false" data-ne="काठमाडौं">Kathmandu</button></li>
+        <li><button type="button" data-city="bhaktapur" aria-pressed="false" data-ne="भक्तपुर">Bhaktapur</button></li>
+      </ol>
+      <p class="hint" aria-live="polite">Tap a place to see what happened there</p>
+      <div class="entry" data-city="kathmandu">
+        <p class="when" data-ne="डिसेम्बर २०२५ – हालसम्म">December 2025 – present</p>
+        <h3 data-ne="लेखा तथा ट्राभल सञ्चालन अधिकृत">Accounts and Travel Operations Officer</h3>
+        <p class="where" data-ne="इजी लिंक्स ट्राभल्स प्रा. लि., गोंगबु, काठमाडौं">Easy Links Travels Pvt. Ltd., Gongabu, Kathmandu</p>
+        <ul>
+          <li data-ne="कम्पनीको लेखा राख्ने">Keep the company's accounts</li>
+          <li data-ne="यात्रा बुकिङ गर्ने">Handle travel bookings</li>
+          <li data-ne="दैनिक कार्यालयका काम हेर्ने">Take care of day-to-day office tasks</li>
+        </ul>
+      </div>
+      <div class="entry" data-city="kathmandu">
+        <p class="when" data-ne="२४ अप्रिल – ४ जुलाई २०२२">24 April – 4 July 2022</p>
+        <h3 data-ne="इन्टर्न">Intern</h3>
+        <p class="where" data-ne="सिटिजन्स बैंक, लम्बगर शाखा, नेपालटार, काठमाडौं">Citizens Bank, Lambagar Branch, Nepaltar, Kathmandu</p>
       </div>
     </section>
 
-    <section class="band" id="skills">
-      <div class="wrap row">
-        <h2>Skills</h2>
-        <div class="skills">
-          <div>
-            <h3>At work</h3>
-            <ul>
-              <li>Accounting</li>
-              <li>Travel booking</li>
-              <li>Office administration</li>
-              <li>Computer operation</li>
-            </ul>
-          </div>
-          <div>
-            <h3>With people</h3>
-            <ul>
-              <li>Clear communication</li>
-              <li>Leadership</li>
-              <li>Confidence and determination</li>
-              <li>Willingness to learn</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Languages</h3>
-            <ul>
-              <li>Nepali</li>
-              <li>English</li>
-              <li>Hindi</li>
-            </ul>
-          </div>
-        </div>
+    <section class="reveal" id="education">
+      <p class="eyebrow" data-ne="अध्ययन">Learning</p>
+      <h2 data-ne="शिक्षा र तालिम">Education and training</h2>
+      <div class="entry" data-city="kathmandu">
+        <p class="when" data-ne="अध्ययनरत">In progress</p>
+        <h3 data-ne="व्यवसाय अध्ययनमा स्नातक (बीबीएस)">Bachelor of Business Studies (BBS)</h3>
+        <p class="where" data-ne="एनआर कलेज, काठमाडौं, त्रिभुवन विश्वविद्यालय">NR College, Kathmandu, Tribhuvan University</p>
+      </div>
+      <div class="entry" data-city="kavre">
+        <p class="when" data-ne="वि.सं. २०७५">2075 BS</p>
+        <h3 data-ne="उच्च माध्यमिक (+२)">Higher Secondary (+2)</h3>
+        <p class="where" data-ne="श्री लक्ष्मी नारायण उच्च माध्यमिक विद्यालय, काभ्रेपलाञ्चोक">Shree Laxmi Narayan Higher Secondary School, Kavrepalanchok</p>
+      </div>
+      <div class="entry" data-city="kavre">
+        <p class="when" data-ne="वि.सं. २०७२">2072 BS</p>
+        <h3 data-ne="एसएलसी">School Leaving Certificate (SLC)</h3>
+        <p class="where" data-ne="श्री लक्ष्मी नारायण उच्च माध्यमिक विद्यालय, काभ्रेपलाञ्चोक">Shree Laxmi Narayan Higher Secondary School, Kavrepalanchok</p>
+      </div>
+      <div class="entry">
+        <p class="when" data-ne="३० अप्रिल – ५ मे २०२३">30 April – 5 May 2023</p>
+        <h3 data-ne="लेखा तालिम">Accounting Training</h3>
+        <p class="where" data-ne="सेरा कम्प्युटर ट्रेनिङ">SERA Computer Training</p>
+      </div>
+      <div class="entry">
+        <p class="when" data-ne="वि.सं. २०७७/०६/१२ – २०७७/१२/२५">2077/06/12 – 2077/12/25 BS</p>
+        <h3 data-ne="कम्प्युटर तालिममा डिप्लोमा">Diploma in Computer Training</h3>
+        <p class="where" data-ne="डेल इन्स्टिच्युट एन्ड कन्सल्टेन्सी प्रा. लि.">Dell Institute &amp; Consultancy Pvt. Ltd.</p>
       </div>
     </section>
 
-    <section class="contact" id="contact">
-      <div class="wrap">
-        <h2>Get in touch</h2>
-        <p><a href="mailto:pramilathapa488@gmail.com">pramilathapa488@gmail.com</a></p>
-        <p><a href="tel:+9779863423338">+977 986-342-3338</a></p>
-        <p>Nayathimi, Bhaktapur, Nepal</p>
+    <section class="reveal" id="languages">
+      <p class="eyebrow" data-ne="सञ्चार">Communication</p>
+      <h2 data-ne="भाषा">Languages</h2>
+      <ul class="chips">
+        <li data-ne="नेपाली">Nepali</li>
+        <li data-ne="अंग्रेजी">English</li>
+        <li data-ne="हिन्दी">Hindi</li>
+      </ul>
+    </section>
+
+    <section class="reveal">
+      <p class="eyebrow" data-ne="सीप">Skills</p>
+      <h2 data-ne="काममा मेरा सीप">What I do well</h2>
+      <ul class="chips">
+        <li data-ne="लेखा">Accounting</li>
+        <li data-ne="यात्रा बुकिङ">Travel booking</li>
+        <li data-ne="कार्यालय व्यवस्थापन">Office administration</li>
+        <li data-ne="कम्प्युटर सञ्चालन">Computer operation</li>
+        <li data-ne="स्पष्ट सञ्चार">Clear communication</li>
+        <li data-ne="नेतृत्व">Leadership</li>
+      </ul>
+    </section>
+
+    <section class="reveal" id="contact">
+      <p class="eyebrow" data-ne="कुरा गरौं">Say hello</p>
+      <h2 data-ne="मलाई सम्पर्क गर्नुहोस्">Contact me</h2>
+      <div class="actions">
+        <a class="btn primary" href="tel:+9779863423338" data-ne="फोन गर्नुहोस्">Call me</a>
+        <button class="btn" type="button" id="save" data-ne="सम्पर्क सेभ गर्नुहोस्">Save contact</button>
+        <button class="btn" type="button" id="copy">Copy email</button>
+        <button class="btn" type="button" id="print" data-ne="पीडीएफ सेभ गर्नुहोस्">Save as PDF</button>
       </div>
+      <p class="address">+977 986-342-3338 · pramilathapa488@gmail.com</p>
     </section>
   </main>
+
+  <footer data-ne="नयाँ ठिमी, भक्तपुर, नेपाल">Nayathimi, Bhaktapur, Nepal</footer>
+  <a class="top" href="#home" aria-label="Back to top">↑</a>
 </body>
 </html>
